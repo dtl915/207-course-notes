@@ -1,7 +1,8 @@
 /**
  * Exercise (Chapter 2: Classes) — ordering objects with {@code Comparable}.
  *
- * Implementing {@code Comparable<Word>} lets Java sort and compare Words for you
+ * Implementing {@code Comparable<Word>} lets Java sort and compare Words for
+ * you
  * (e.g. with {@code Collections.sort}). The class header already declares
  * {@code implements Comparable<Word>}; your job is to complete {@link
  * #compareTo(Word)} so Words are ordered by their length. Edit only this file.
@@ -32,12 +33,10 @@ public class Word implements Comparable<Word> {
    *
    * @param other the word to compare with
    * @return negative, zero, or positive as this word is shorter, the same
-   *     length, or longer than other
+   *         length, or longer than other
    */
   @Override
   public int compareTo(Word other) {
-    // TODO: String has a .length() method. The difference of the two lengths is
-    //       already negative / zero / positive in the right cases.
-    return 0;
+    return text.length() - other.text.length();
   }
 }
